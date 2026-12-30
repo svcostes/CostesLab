@@ -1,0 +1,13 @@
+setup.py
+costeslab/__init__.py
+costeslab/detection.py
+costeslab/io.py
+costeslab/measurements.py
+costeslab/segmentation.py
+costeslab/stats.py
+costeslab/visualization.py
+costeslab.egg-info/PKG-INFO
+costeslab.egg-info/SOURCES.txt
+costeslab.egg-info/dependency_links.txt
+costeslab.egg-info/requires.txt
+costeslab.egg-info/top_level.txt

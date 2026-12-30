@@ -1,0 +1,12 @@
+diplib
+tifffile
+numpy
+scipy
+scikit-image
+scikit-learn
+cellpose
+plotly
+pandas
+matplotlib
+tqdm
+czifile
